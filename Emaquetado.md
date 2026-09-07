@@ -60,4 +60,4 @@ También podemos utilizar:
 * Cúter.
 * Regla.
 
-> **💡 Consejo:** Para que la maqueta sea más atractiva, se pueden combinar materiales reciclados con elementos decorativos y utilizar carteles para identificar cada componente de la estación meteorológica.
+

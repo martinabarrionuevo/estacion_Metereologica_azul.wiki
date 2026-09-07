@@ -1,63 +1,97 @@
 
 <img width="1536" height="1024" alt="ChatGPT Image 7 sept 2026, 11_55_31 a m" src="https://github.com/user-attachments/assets/2909c958-969c-478f-ac79-38d5235b8404" />
 
-## 🧰 Materiales para la maqueta
+## 🛒 LISTA COMPLETA DE MATERIALES PARA LA MAQUETA
 
-Para construir la maqueta de nuestra **estación meteorológica**, utilizamos materiales fáciles de conseguir y elementos reciclables para representar el paisaje y las diferentes estructuras.
+### 📐 1. Estructura
 
-### 🟩 Base de la maqueta
+* Base de **60 cm × 40 cm**
+* Telgopor grueso, MDF o cartón rígido
+* Cartón pluma (foamboard) para el fondo
+* Cartulina o goma EVA azul para el cielo
+* Silicona caliente
+* Pistola para silicona
+* Pegamento
+* Cúter
+* Tijera
+* Regla
 
-* 1 plancha de **telgopor grueso**, cartón o madera.
-* **Pasto artificial** o fieltro verde para cubrir la base.
-* Pintura verde, en caso de no utilizar pasto artificial.
+### 🌱 2. Paisaje
 
-### 🌤️ Fondo
+* Pasto artificial o fieltro verde
+* Goma EVA verde
+* Plantitas artificiales
+* Musgo artificial
+* Piedritas
+* Tierra decorativa
+* Árboles pequeños
+* Palitos de madera para realizar cercos
+* Pintura blanca para el cerco
 
-* Cartón pluma (foamboard) o cartón grueso azul.
-* Cartulina o goma EVA azul.
-* Letras para formar el cartel **“ESTACIÓN METEOROLÓGICA”**.
+### 🌊 3. EL RÍO Y LOS 3 TIPOS DE AGUA
 
-### 🌳 Decoración del paisaje
+Se recomienda utilizar **3 pequeños recipientes transparentes** para mantener cada tipo de agua separado y facilitar su observación.
 
-* Algodón para representar las nubes.
-* Goma EVA amarilla y naranja para realizar el sol.
-* Árboles artificiales o elaborados con materiales reciclados.
-* Plantitas artificiales o musgo.
-* Piedritas o tierra decorativa.
+**Materiales:**
 
-### 🏠 Estructuras
+* 3 recipientes transparentes pequeños
 
-Utilizamos cartón, cartón pluma o madera balsa para construir:
+  * Vasos plásticos transparentes
+  * Recipientes de acrílico
+  * Botellas plásticas cortadas
+* Silicona para sellarlos
+* Piedritas para decorar los bordes
+* Arena o tierra
 
-* La pequeña casita donde se encuentra el **sensor DHT11**.
-* Los postes.
-* Las estructuras que sostienen los sensores.
+#### 💧 Agua 1: Natural
 
-También podemos utilizar:
+* Agua limpia
 
-* Palitos de helado.
-* Brochettes o palitos de madera.
-* Sorbetes o tubos pequeños para realizar algunos soportes.
+#### 🟤 Agua 2: Turbia
 
-### 🚧 Cerco
+* Agua mezclada con tierra o arena
 
-* Palitos de helado pequeños o palitos de madera.
-* Pintura blanca.
+#### ⚠️ Agua 3: Contaminada
 
-### 🏷️ Carteles y explicaciones
+Para representar la contaminación de forma segura:
 
-* Cartulina blanca.
-* Cartulina negra o impresiones.
-* Papel adhesivo para realizar las etiquetas de cada sensor.
+* Agua + una pequeña cantidad de colorante
+* Pequeños elementos decorativos que representen basura
 
-### 🔧 Herramientas y materiales de unión
+> ⚠️ **Importante:** No utilizar sustancias peligrosas ni productos químicos reales para simular la contaminación.
 
-* Pegamento o cinta doble faz.
-* Silicona caliente.
-* Pistola encoladora.
-* Pegamento fuerte.
-* Tijera.
-* Cúter.
-* Regla.
+### 🔌 4. Electrónica de la estación
 
+* Arduino
+* Protoboard
+* Pantalla LCD 16x2 con módulo I2C
+* Sensor DHT11
+* Sensor MQ-2
+* LED rojo 🔴
+* LED azul 🔵
+* 2 resistencias de 220 Ω
+* Buzzer piezoeléctrico
+* Cables jumper
 
+**Sensores adicionales:**
+
+* 💧 Sensor de nivel de agua
+* 🌱 Sensor de humedad del suelo
+* 🎨 Sensor de color para analizar visualmente el agua
+
+### 🏠 5. Estructuras para los sensores
+
+* Cartón
+* Cartón pluma
+* Palitos de helado
+* Palitos de brochette
+* Sorbetes o tubos pequeños
+* Goma EVA
+* Pintura
+
+### ☀️☁️ 6. Decoración
+
+* Algodón para las nubes ☁️
+* Goma EVA amarilla para el sol ☀️
+* Cartulina para los carteles
+* Papel para imprimir los nombres de los sensores

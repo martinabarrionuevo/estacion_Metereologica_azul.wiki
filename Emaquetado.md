@@ -1,5 +1,4 @@
 
-<img width="1536" height="1024" alt="ChatGPT Image 7 sept 2026, 11_55_31 a m" src="https://github.com/user-attachments/assets/2909c958-969c-478f-ac79-38d5235b8404" /> 
 
 <img width="696" height="474" alt="Captura" src="https://github.com/user-attachments/assets/be6c84ad-7d52-4f47-a6cb-ee862a66da6b" />
 
